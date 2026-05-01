@@ -1,0 +1,73 @@
+:root {
+  /* Deep slate + cyan accent */
+  --bg-0: #0b0f14;
+  --bg-1: #0f1520;
+  --bg-2: #141c2a;
+  --line: rgba(255, 255, 255, 0.08);
+  --text: #9aa4b2;
+  --text-strong: #e8edf4;
+  --accent: #2dd4bf;
+  --accent-dim: rgba(45, 212, 191, 0.12);
+  --warn: #fbbf24;
+  --danger: #f87171;
+  --font: 'Sora', system-ui, sans-serif;
+  --radius: 14px;
+  --shadow: 0 24px 50px rgba(0, 0, 0, 0.45);
+  --mono: ui-monospace, 'Cascadia Code', monospace;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 16px;
+}
+
+body {
+  margin: 0;
+  min-height: 100dvh;
+  color: var(--text);
+  background: radial-gradient(
+      120% 80% at 0% 0%,
+      rgba(45, 212, 191, 0.12),
+      transparent 50%
+    ),
+    radial-gradient(
+      100% 60% at 100% 0%,
+      rgba(99, 102, 241, 0.12),
+      transparent 45%
+    ),
+    var(--bg-0);
+  font-family: var(--font);
+  line-height: 1.55;
+}
+
+#root {
+  min-height: 100dvh;
+}
+
+a {
+  color: inherit;
+}
+
+::selection {
+  background: var(--accent-dim);
+  color: var(--text-strong);
+}
+
+code {
+  font-family: var(--mono);
+  font-size: 0.9em;
+  color: var(--accent);
+  background: rgba(0, 0, 0, 0.35);
+  padding: 0.1em 0.35em;
+  border-radius: 6px;
+}
